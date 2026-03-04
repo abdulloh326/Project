@@ -1,0 +1,279 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+}
+select option {
+  color: rgb(0, 72, 255);
+  background-color: rgb(0, 255, 0);
+  border-radius: 5px;
+}
+nav img {
+  width: 50px;
+  height: 50px;
+}
+
+nav,
+nav div,
+nav ul {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  gap: 40px;
+}
+nav ul li {
+  list-style-type: none;
+  font-size: 18px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: black;
+  transition: 0.2s;
+}
+
+nav div h1 {
+  color: rgb(0, 255, 0);
+  margin-left: 10px;
+  transition: 0.2s;
+}
+
+button {
+  cursor: pointer;
+}
+nav button {
+  width: 100px;
+  height: 30px;
+  background-color: rgb(0, 255, 0);
+  color: black;
+  border: none;
+  border-radius: 7px;
+  transition: 0.2s;
+}
+nav button:hover {
+  background-color: rgb(0, 72, 255);
+  color: white;
+}
+nav ul li a:hover {
+  color: rgb(0, 72, 255);
+}
+
+nav div h1:hover {
+  color: rgb(0, 72, 255);
+  cursor: pointer;
+}
+nav div img:hover {
+  cursor: pointer;
+}
+
+.uzb img {
+  margin-top: 60px;
+  width: 1270px;
+  height: 620px;
+  margin-left: 120px;
+}
+.uzb {
+  position: relative;
+}
+.vii {
+  position: absolute;
+  top: 15%;
+  left: 15%;
+  color: black;
+  font-family: cursive;
+  width: 700px;
+  font-size: 25px;
+}
+
+.zzz button {
+  position: absolute;
+  top: 90%;
+  left: 15%;
+  color: black;
+  background-color: rgb(0, 255, 0);
+  width: 150px;
+  height: 40px;
+  border: none;
+  border-radius: 5px;
+  transition: 0.2s;
+}
+.zzz button:hover {
+  background-color: rgb(0, 72, 255);
+  color: white;
+}
+.name {
+  position: absolute;
+  top: 90%;
+  left: 30%;
+  background-color: blue;
+  width: 150px;
+  height: 40px;
+  padding: 10px 10px 10px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.name:hover {
+  background-color: rgb(0, 255, 0);
+  color: white;
+}
+.tex {
+  text-align: center;
+  margin-top: 65px;
+  color: rgb(0, 255, 0);
+}
+.tex p {
+  color: black;
+}
+.tex h1 {
+  font-size: 45px;
+}
+.tex2 {
+  text-align: center;
+  margin-top: 85px;
+  color: rgb(0, 72, 255);
+}
+
+.tex2 p {
+  color: black;
+}
+.tex2 h1 {
+  font-size: 45px;
+}
+
+.kart {
+  margin-top: 80px;
+  width: 300px;
+  height: 400px;
+  background-color: whitesmoke;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+.kart img {
+  width: 300px;
+  height: 200px;
+  border-radius: 5px;
+}
+.kart2 {
+  margin-top: 80px;
+  width: 300px;
+  height: 400px;
+  background-color: whitesmoke;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+.kart2 img {
+  width: 300px;
+  height: 200px;
+  border-radius: 5px;
+}
+.shah {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.kart p {
+  margin-top: 10px;
+}
+.kart h1 {
+  color: rgb(17, 255, 0);
+  font-weight: 800;
+}
+.kart:hover {
+  transform: scale(1.02);
+  cursor: pointer;
+}
+.kart button {
+  width: 150px;
+  height: 40px;
+  margin-top: 20px;
+  background-color: rgb(0, 255, 0);
+  border: none;
+  border-radius: 5px;
+}
+
+.kart2 p {
+  margin-top: 10px;
+}
+.kart2 h1 {
+  color: rgb(0, 72, 255);
+  font-weight: 1000;
+}
+.kart2:hover {
+  transform: scale(1.02);
+  cursor: pointer;
+}
+.kart2 button {
+  width: 150px;
+  height: 40px;
+  margin-top: 20px;
+  background-color: rgb(0, 72, 255);
+  border: none;
+  border-radius: 5px;
+  color: white;
+}
+.se {
+  margin-top: 80px;
+}
+.kart3 h1 {
+  text-align: center;
+  color: gold;
+  margin-bottom: 50px;
+}
+.car {
+  width: 300px;
+  height: 300px;
+  background-color: whitesmoke;
+  transition: 0.2s;
+}
+.pps {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 50px;
+}
+.car img {
+  width: 100px;
+  height: 100px;
+  margin-left: 80px;
+}
+.car h1 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  margin-top: 5px;
+  margin-left: 100px;
+  color: black;
+  font-weight: 900;
+}
+.car p {
+  margin-top: 15px;
+  margin-left: 20px;
+}
+.car button {
+  background-color: chartreuse;
+  border: none;
+  width: 200px;
+  height: 40px;
+  border-radius: 5px;
+  margin-top: 20px;
+  margin-left: 40px;
+}
+.car:hover {
+  transform: scale(1.02);
+}
+footer {
+  margin-top: 100px;
+  text-align: center;
+}
+footer img {
+  width: 25px;
+  height: 25px;
+}
