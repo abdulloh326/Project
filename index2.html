@@ -4,31 +4,52 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="./style2.css">
+    <style>
+        .roy{
+           margin-left: 600px;
+            margin-top: 250px;
+            background-color: whitesmoke;
+            width: 400px;
+            height: 300px;
+            font-family: sans-serif;
+        }
+        h1{
+            text-align: center;
+        }
+        input{
+            width: 300px;
+            height: 30px;
+            margin-bottom: 10px;
+            margin-left: 40px;
+        }
+        button{
+            background-color: rgb(0, 174, 255);
+            border: 2px solid rgb(0, 174, 255);
+            border-radius: 5px;
+            width: 200px;
+            height: 30px;
+            margin-top: 10px;
+            margin-left: 90px;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: royalblue;
+            border: 2px solid royalblue;
+        }
+    </style>
 </head>
 <body>
-        <header>
-        <nav>
-            <div><img src="./uzb.avif" alt="#"><h1>Uzbekistan</h1></div>
-            <ul>
-                <li><a href="#">Asosiy</a></li>
-                <li><a href="#">Shaharlar</a></li>
-                <li><a href="#">Viloyatlar</a></li>
-                <li><a href="#">Eng mashxur joylar</a></li>
-            </ul>
-            <button>Sig in</button>
-            <select name="" id="">
-                <option value="Uzb">Uzb</option>
-                <option value="Eng">Eng</option>
-                <option value="Rus">Rus</option>
-            </select>
-        </nav>
-    </header>
-    <div class="div">
-        <div><input type="text" placeholder="Email kiriting"></div>
-        <div><input type="password" placeholder="password kiriting"></div>
-        <div><button>Kirish</button></div>
+    <div class="roy">
+        <h1>Ro'yhatdan o'tish</h1>
+
+       <form>
+        <div><input type="text" placeholder="Ismingizni kiriting" required></div>
+        <div><input type="email" placeholder="Emailingizni kiriting" required></div>
+        <div><input type="password" placeholder="Passwordingizni kiriting" required></div>
+        <div><input type="password" placeholder="Passwordingizni qayta kiriting" required></div>
         
+        <button type="submit">Ro'yhatdan o'tish</button>
+        </form> 
     </div>
 </body>
 </html>
