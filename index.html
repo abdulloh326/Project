@@ -5,39 +5,42 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <link rel="stylesheet" href="./style.css" />
-    <link rel="stylesheet" href="./index2.html" />
   </head>
   <body>
     <header>
       <nav>
         <div>
-          <img src="./uzb.avif" alt="#" />
+          <img src="./map2.jpg" alt="#" />
           <h1>Uzbekistan</h1>
         </div>
         <ul>
-          <li><a href="#">Asosiy</a></li>
-          <li><a href="#">Shaharlar</a></li>
-          <li><a href="#">Viloyatlar</a></li>
-          <li><a href="#">Eng mashxur joylar</a></li>
+          <li><a href="#asosiy">Asosiy</a></li>
+          <li><a href="#shahalar">Shaharlar va Viloyatlar</a></li>
+          <li><a href="#qora">Avtonom davlatlar</a></li>
+          <li><a href="#joylar">Eng mashxur joylar</a></li>
         </ul>
-        <button><a href="./index2.html">Sig in</a></button>
-        
+        <button><a href="./index2.html" target="_blank">Sign in</a></button>
+
         <select>
-          <option>Tilni tanglang</option>
+          <option disabled selected hidden>Tilni tanglang</option>
           <option value="Uzb">Uzb</option>
           <option value="Eng">Eng</option>
           <option value="Rus">Rus</option>
         </select>
       </nav>
     </header>
-    <section>
+    <section id="asosiy">
       <div class="uzb">
         <img src="./uzbekistan.jpg" alt="Hasan megal uuuu" />
         <div class="vii">
           <h1>
-            Assalomu Alaykum hurmatlik sayyoh siz biz bilan Uzbekistan bilan
-            tanishib olishingiz mumkin va siz bizdagi qulayliklardan foydalansangiz mamnun bo'lamiz.
+            Welcome to Uzbekistan
           </h1>
+          <h2>
+            Assalomu Alaykum hurmatlik sayyoh siz biz bilan Uzbekistan bilan
+            tanishib olishingiz mumkin va siz bizdagi qulayliklardan
+            foydalansangiz mamnun bo'lamiz.
+          </h2>
         </div>
         <div class="zzz">
           <button>Tanishib chiqish</button>
@@ -47,11 +50,11 @@
         </div>
       </div>
     </section>
-    <section>
+    <section id="joylar">
       <div class="tex">
-        <h1>Mashxur shaharlar</h1>
-        <p>bu shaharlarga borishingizni tavsiya etamiz chiryolik shaharlar</p>
-        <hr>
+        <h1>TOP 3 ta mashxur shaharlar 🤩</h1>
+        <p>Agar O'zbekiston ga kelsangiz bu shaharlarga albbat borishingizni tavsiya qilaman. 👍🏻</p>
+        <p>Xozirda bu shahalrga borish -30% da</p>
       </div>
       <div class="shah">
         <div class="kart">
@@ -62,18 +65,25 @@
             markazi sifatida rivojlangan. Namangan ayniqsa gullari bilan mashhur
             — har yili bu yerda “Gullar festivali” o'tkaziladi.
           </p>
-          <button>Xaritadan ko'rish</button>
+          <div class="wer">
+          <del><p>Borish narxi 120$</p></del>
+          <p>Borish narxi 99$</p>
+          </div>
+          <button><a href="https://www.google.com/maps/place/%D0%9D%D0%B0%D0%BC%D0%B0%D0%BD%D0%B3%D0%B0%D0%BD,+%D0%9D%D0%B0%D0%BC%D0%B0%D0%BD%D0%B3%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F+%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C,+%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD/@40.9704676,71.6446225,12z/data=!3m1!4b1!4m6!3m5!1s0x38bb4c1b2e60eea5:0x36ef7252c4c12106!8m2!3d41.0057729!4d71.6436028!16zL20vMDZ0cm1o?entry=ttu&g_ep=EgoyMDI2MDMwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" >Xaritadan ko'rish</a></button>
         </div>
         <div class="kart">
           <img src="./buxo.jpg" alt="assalom yo'llovchilar" />
           <h1>Buxoro</h1>
           <p>
-            Buxoro qadimda Buyuk Ipak yo'li ustida joylashgan muhim savdo va
-            ilm-fan markazi bo''lgan. Shahar ko'plab tarixiy obidalari bilan
+            Shahar ko'plab tarixiy obidalari bilan
             mashhur va uning tarixiy markazi "UNESCO" ning Jahon merosi
             ro'yxatiga kiritilgan.
           </p>
-          <button>Xaritadan ko'rish</button>
+                    <div class="wer">
+          <del><p>Borish narxi 240$</p></del>
+          <p>Borish narxi 199$</p>
+          </div>
+          <button><a href="https://www.google.com/maps/place/Bukhara" target="_blank">Xaritadan ko'rish</a></button>
         </div>
         <div class="kart">
           <img src="./tash.jpg" alt="assalom yo'llovchilar" />
@@ -83,18 +93,22 @@
             Osiyodagi eng qadimiy shaharlardan biri bo'lib, 2200 yildan ortiq
             tarixga ega.
           </p>
-          <button>Xaritadan ko'rish</button>
+                    <div class="wer">
+          <del><p>Borish narxi 260$</p></del>
+          <p>Borish narxi 169$</p>
+          </div>
+          <button><a href="https://www.google.com/maps/place/Tashkent" target="_blank">Xaritadan ko'rish</a></button>
         </div>
       </div>
     </section>
-    <section>
+    <section id="shahalar">
+    
       <div class="tex2">
-        <h1>Shaharlar va Viloyatlar</h1>
+        <h1>Shaharlar va Viloyatlar ✅</h1>
         <p>
           Sizga bu joylarlarni hammasini sayohat qilib chqishingizni tavsiya
-          beraman.
+          beraman. 😀
         </p>
-        <hr>
       </div>
       <div class="shah">
         <div class="kart2">
@@ -105,18 +119,25 @@
             markazi sifatida rivojlangan. Namangan ayniqsa gullari bilan mashhur
             — har yili bu yerda “Gullar festivali” o'tkaziladi.
           </p>
-          <button>Xaritadan ko'rish</button>
+                              <div class="wer">
+          <del><p>Borish narxi 260$</p></del>
+          <p>Borish narxi 169$</p>
+          </div>
+          <button><a href="https://www.google.com/maps/place/%D0%9D%D0%B0%D0%BC%D0%B0%D0%BD%D0%B3%D0%B0%D0%BD,+%D0%9D%D0%B0%D0%BC%D0%B0%D0%BD%D0%B3%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F+%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C,+%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD/@40.9704676,71.6446225,12z/data=!3m1!4b1!4m6!3m5!1s0x38bb4c1b2e60eea5:0x36ef7252c4c12106!8m2!3d41.0057729!4d71.6436028!16zL20vMDZ0cm1o?entry=ttu&g_ep=EgoyMDI2MDMwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" >Xaritadan ko'rish</a></button>
         </div>
         <div class="kart2">
           <img src="./buxo.jpg" alt="assalom yo'llovchilar" />
           <h1>Buxoro</h1>
           <p>
-            Buxoro qadimda Buyuk Ipak yo'li ustida joylashgan muhim savdo va
-            ilm-fan markazi bo''lgan. Shahar ko'plab tarixiy obidalari bilan
+          Shahar ko'plab tarixiy obidalari bilan
             mashhur va uning tarixiy markazi "UNESCO" ning Jahon merosi
             ro'yxatiga kiritilgan.
           </p>
-          <button>Xaritadan ko'rish</button>
+                              <div class="wer">
+          <del><p>Borish narxi 260$</p></del>
+          <p>Borish narxi 169$</p>
+          </div>
+          <button><a href="https://www.google.com/maps/place/Bukhara" target="_blank">Xaritadan ko'rish</a></button>
         </div>
         <div class="kart2">
           <img src="./tash.jpg" alt="assalom yo'llovchilar" />
@@ -126,7 +147,11 @@
             Osiyodagi eng qadimiy shaharlardan biri bo'lib, 2200 yildan ortiq
             tarixga ega.
           </p>
-          <button>Xaritadan ko'rish</button>
+                              <div class="wer">
+          <del><p>Borish narxi 260$</p></del>
+          <p>Borish narxi 169$</p>
+          </div>
+          <button><a href="https://www.google.com/maps/place/Tashkent" target="_blank">Xaritadan ko'rish</a></button>
         </div>
       </div>
       <div class="shah">
@@ -138,19 +163,24 @@
             hunarmandchilik, mato va mebel ishlab chiqarish bilan tanilgan.
             Vodiy va tog‘lar aralash hudud tabiiy go‘zalliklarni beradi.
           </p>
-          <button>Xaritadan ko'rish</button>
+          <div class="ll">
+            <p>Borish narxi 109$</p>
+          </div>
+          <button><a href="https://www.google.com/maps/place/Andijan" target="_blank">Xaritadan ko'rish</a></button>
         </div>
         <div class="kart2">
           <img src="./samar.jfif" alt="assalom yo'llovchilar" />
           <h1>Samarqand</h1>
           <p>
-            Tarixiy shaharlar va qadimiy yodgorliklar bilan mashhur. Registon
+           Registon
             maydoni, Shohi Zinda majmuasi va Amir Temur maqbarasi bu hududning
             eng taniqli diqqatga sazovor joylaridir. Shahar qadimiy karvon
             yo‘llari bo‘ylab rivojlangan va madaniy meros bilan boy.
           </p>
-          <button>Xaritadan ko'rish</button>
-        </div>
+                   <div class="ll">
+            <p>Borish narxi 209$</p>
+          </div>
+         <button><a href="https://www.google.com/maps/place/Samarkand" target="_blank">Xaritadan ko'rish</a></button>        </div>
         <div class="kart2">
           <img src="./surxon.jpg" alt="assalom yo'llovchilar" />
           <h1>Surxandaryo</h1>
@@ -160,7 +190,12 @@
             boy. Viloyatning tog‘li hududlari va daryolari tabiatni go‘zal
             qiladi.
           </p>
-          <button>Xaritadan ko'rish</button>
+                   <div class="ll">
+            <p>Borish narxi 169$</p>
+          </div>
+                <button><a href="https://www.google.com/maps/place/Termez" target="_blank">Xaritadan ko'rish</a></button>        
+                </div>
+
         </div>
       </div>
       <div class="shah">
@@ -168,12 +203,15 @@
           <img src="./far.jpg" alt="assalom yo'llovchilar" />
           <h1>Farg'ona</h1>
           <p>
-            Farg‘ona vodiysida joylashib, meva-sabzavot yetishtirish, paxta va
-            sanoat rivojlangan. Tog‘lar va vodiylar aralash tabiati bu hududni
+           Tog‘lar va vodiylar aralash tabiati bu hududni
             go‘zal qiladi. Farg‘onada ishlab chiqarish korxonalari, bozorlar va
             hunarmandchilik an’anasi rivojlangan.
           </p>
-          <button>Xaritadan ko'rish</button>
+                   <div class="ll">
+            <p>Borish narxi 149$</p>
+          </div>
+                    <button><a href="https://www.google.com/maps/place/Fergana" target="_blank">Xaritadan ko'rish</a></button>        
+
         </div>
         <div class="kart2">
           <img src="./naxo.jpg" alt="assalom yo'llovchilar" />
@@ -183,18 +221,24 @@
             bilan mashhur. Navoiy shahrida konchilik, energetika va sanoat
             rivojlangan, shuningdek, tabiiy resurslar boy.
           </p>
-          <button>Xaritadan ko'rish</button>
+                   <div class="ll">
+            <p>Borish narxi 99$</p>
+          </div>
+         <button><a href="https://www.google.com/maps/place/Navoi" target="_blank">Xaritadan ko'rish</a></button>        
         </div>
         <div class="kart2">
           <img src="./jizzax.jpg" alt="assalom yo'llovchilar" />
           <h1>Jizzax</h1>
           <p>
-            Tog‘lar va vodiylar aralash hudud, qishloq xo‘jaligi va konchilik
+            Qishloq xo‘jaligi va konchilik
             rivojlangan. Hudud tabiati xilma-xil bo‘lib, tog‘lar, dashtlar va
             sug‘orilgan dala yerlari mavjud. Jizzax shahrida sanoat va transport
             tarmoqlari rivojlangan..
           </p>
-          <button>Xaritadan ko'rish</button>
+                   <div class="ll">
+            <p>Borish narxi 199$</p>
+          </div>
+             <button><a href="https://www.google.com/maps/place/Jizzakh" target="_blank">Xaritadan ko'rish</a></button>   
         </div>
       </div>
       <div class="shah">
@@ -204,10 +248,12 @@
           <p>
             Amudaryo havzasida joylashgan va tarixiy shaharlari bilan mashhur.
             Urganch shahri arxeologik yodgorliklar, qadimiy madrasalar va
-            madaniyat markazlari bilan tanilgan. Viloyatning tabiati ham o‘ziga
-            xos: dashtlar, daryolar va sug‘orilgan maydonlar mavjud.
+            madaniyat markazlari bilan tanilgan.
           </p>
-          <button>Xaritadan ko'rish</button>
+                   <div class="ll">
+            <p>Borish narxi 139$</p>
+          </div>
+          <button><a href="https://www.google.com/maps/place/Urgench" target="_blank">Xaritadan ko'rish</a></button> 
         </div>
         <div class="kart2">
           <img src="./qashqa.jfif" alt="assalom yo'llovchilar" />
@@ -215,10 +261,12 @@
           <p>
             Janubiy hududda joylashgan, issiq iqlim, paxta va neft sanoati bilan
             mashhur. Qarshi shahri viloyat markazi bo‘lib, tarixiy va zamonaviy
-            binolarga boy. Hudud tog‘lar, cho‘llar va sug‘orilgan dala yerlari
-            bilan ajralib turadi.
+            binolarga boy.
           </p>
-          <button>Xaritadan ko'rish</button>
+                   <div class="ll">
+            <p>Borish narxi 219$</p>
+          </div>
+              <button><a href="https://www.google.com/maps/place/Qarshi" target="_blank">Xaritadan ko'rish</a></button> 
         </div>
         <div class="kart2">
           <img src="./sir.jpg" alt="assalom yo'llovchilar" />
@@ -228,94 +276,154 @@
             Viloyatning tabiati asosan tekislik va sug‘orilgan maydonlardan
             iborat. Aholisi qishloq xo‘jaligi bilan faol shug‘ullanadi.
           </p>
-          <button>Xaritadan ko'rish</button>
+                   <div class="ll">
+            <p>Borish narxi 159$</p>
+          </div>
+         <button><a href="https://www.google.com/maps/place/Gulistan" target="_blank">Xaritadan ko'rish</a></button> 
+        </div>
         </div>
       </div>
-    </section>
+      </section>
+
+      <section id="qora">
+
+        <div class="qqq">
+                <div class="avro">
+          <h1>Avtonom davlatlar 🌐</h1>
+          </div>
+        <div class="qora">
+          <img src="qora.webp" alt="chiya bo'ri">
+          <h1>Qoraqalpog'iston</h1>
+          <p>Qoraqalpogʻiston Respublikasi — Oʻzbekiston tarkibidagi avtonom respublika. Poytaxti Nukus shahri. Hududi asosan choʻl va dashtlardan iborat bo‘lib, yaqinida Orol dengizi joylashgan. Qoraqalpogʻistonda qoraqalpoq, oʻzbek va boshqa millatlar yashaydi. Iqtisodiyotida qishloq xoʻjaligi, chorvachilik va baliqchilik muhim oʻrin tutadi.</p>
+           <button><a href="https://www.google.com/maps/place/Nukus" target="_blank">Xaritadan ko'rish</a></button> 
+        </div>
+      </div>
+      </section>
 
     <section class="se">
       <div class="kart3">
         <h1>Hizmatlarimiz</h1>
-        <hr>
       </div>
       <div class="pps">
         <div class="car">
+           <img src="./star.png" alt="">
           <h1>Hotel</h1>
           <img src="./hotel.jpg" alt="Vivuvuuvuvuvu" />
           <p>
             Bizning hotel xizmatimiz orqali oson mexmonxona topishingiz mumkin.
           </p>
+          <div class="ll">
+            <p>Xizmat 100$-1000$ gacha(haftasiga)</p>
+          </div>
           <button>Xizmatdan foydalanish</button>
         </div>
         <div class="car">
+           <img src="./star.png" alt="">
           <h1>Taxi</h1>
           <img src="./taxi.png" alt="Vivuvuuvuvuvu" />
           <p>
             Bizning taxi xizmatimizdan foydalanib arzon va tez taxi topishingiz
             mumkin.
           </p>
+          <div class="ll">
+            <p>Xizmati tarifga qarab 3$-29$ gacha</p>
+          </div>
           <button>Xizmatdan foydalanish</button>
         </div>
         <div class="car">
+           <img src="./star.png" alt="">
           <h1>Market</h1>
           <img src="./market.png" alt="Vivuvuuvuvuvu" />
           <p>
             Bizning market xizmatidan foydalanib o'zingizga yaqin va qulay
             marketni topishingiz mumkin.
           </p>
+            <div class="ll">
+            <p>Xizmat joyiga qarab 2$-200$ gacha</p>
+          </div>
           <button>Xizmatdan foydalanish</button>
         </div>
         <div class="car">
+           <img src="./star.png" alt="">
           <h1>Airplane</h1>
           <img src="./samal.png" alt="Vivuvuuvuvuvu" />
           <p>
-            Bizning xizmatda samalyot xizmatimizdan foydalanib arzon va tez bilet topsangizz boladi
+            Bizning xizmatda samalyot xizmatimizdan foydalanib arzon va tez
+            bilet topsangizz boladi
           </p>
+        <div class="ll">
+            <p>Uchish joyiga qarab 200$-5000$ gacha</p>
+          </div>
           <button>Xizmatdan foydalanish</button>
         </div>
       </div>
       <div class="pps">
         <div class="car">
+           <img src="./star.png" alt="">
           <h1>Hospital</h1>
           <img src="./hos.png" alt="Vivuvuuvuvuvu" />
           <p>
-            Bizning shifoxona xizmatimiz bilan qayerda yaxshi shifoxona borligini topishingiz mumkin
+            Bizning shifoxona xizmatimiz bilan qayerda yaxshi shifoxona
+            borligini topishingiz mumkin
           </p>
+          <div class="ll">
+            <p>Tekin 0$-0$ gacha</p>
+          </div>
           <button>Xizmatdan foydalanish</button>
         </div>
         <div class="car">
+           <img src="./star.png" alt="">
           <h1>Rent car</h1>
-          <img src="./taxi.png" alt="Vivuvuuvuvuvu" />
+          <img src="./rent.png" alt="Vivuvuuvuvuvu" />
           <p>
-            Rent car xizmatidan foydalanib oson va tez ijaraga mashina topsangiz bo'ladi.
+            Rent car xizmatidan foydalanib oson va tez ijaraga mashina topsangiz
+            bo'ladi.
           </p>
+          <div class="ll">
+            <p>Mashinaga qarab 100$-10000$ gacha(kun)</p>
+          </div>
           <button>Xizmatdan foydalanish</button>
         </div>
         <div class="car">
+           <img src="./star.png" alt="">
           <h1>Concert ticket</h1>
           <img src="./con].jpg" alt="Vivuvuuvuvuvu" />
           <p>
             biz siz uchun tez va qulay konserttlar uchun chipta topib beramiz
           </p>
+                    <div class="ll">
+            <p>Konsert joyiga qarab 10$-400$ gacha</p>
+          </div>
           <button>Xizmatdan foydalanish</button>
         </div>
         <div class="car">
+       
+            <img src="./star.png" alt="">
           <h1>GYM</h1>
           <img src="./gym.png" alt="Vivuvuuvuvuvu" />
           <p>
-            agarda sizga zal xizmati ham kerak bolsa unda sizga tez, qulay, oson sport zal topib beramiz. 
+            agarda sizga zal xizmati ham kerak bolsa unda sizga tez, qulay, oson
+            sport zal topib beramiz.
           </p>
+                              <div class="ll">
+            <p>Joyiga va soatiga qarab 5$-300$ gacha</p>
+          </div>
           <button>Xizmatdan foydalanish</button>
         </div>
       </div>
     </section>
+   
+
+
     <footer>
-      <h1>Siz bilan Uzbekistan jamoasi bo'ldi!</h1>
+      <h1>Siz bilan Abdulloh jamoasi bo'ldi ✔</h1>
       <br />
-      <p>Biz sizga yordam berganimizdan hursandmiz!</p>
+      <p>Biz sizga yordam berganimizdan hursandmiz! 😉</p>
       <br />
+      <p>Bizmi ijtimoiy tarmoqlarda kuzatib boring.</p>
+      <p>👇🏻</p>
       <p>
-        <img src="./tele.jpg" alt="" /><a href="t.me/@mamadaliyev_326"
+        <img src="./tele.jpg" alt="" /><a href="https/t.me/@mamadaliyev_326"
           >Telegram</a
         >
       </p>
@@ -326,8 +434,14 @@
         >
       </p>
       <p><img src="./yt.avif" alt="" /><a href="#">You Tube</a></p>
+      <p><img src="./tiki.png" alt=""><a href="#">Tik Tok</a></p>
+      <p><img src="./fake.webp" alt=""><a href="#">Facebook</a></p>
       <br />
-      <p>&copy; Uzbekistan 2026</p>
+      <p>Tel: +998 77 326 00 18</p>
+      <p>Tel 2: +998 77 384 00 18</p>
+      <br>
+      <p>&copy; Abdulloh jamoasi 2026</p>
+    <br>
     </footer>
   </body>
 </html>
